@@ -71,6 +71,10 @@ class ConfigManager:
                         'no_prompt': False,
                         "sample_steps": 32,
                         "super_sampling": False,
+                        "fragment_interval": 0.3,
+                        "cfg_rate": 1.3,
+                        "use_cuda_graph": True,
+                        "use_flash_attention": True,
                     }
                 },
                 'current_preset': 'Default',

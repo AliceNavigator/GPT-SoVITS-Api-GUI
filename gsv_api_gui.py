@@ -136,10 +136,10 @@ class GSVApiGUI(QWidget):
         scaling_factor = max(1.0, dpi / 96.0)  # assuming 96 DPI as the base
 
         # Scale the window size
-        base_width, base_height = 800, 820
+        base_width, base_height = 800, 830
         scaled_width = int(base_width * scaling_factor)
         scaled_height = int(base_height * scaling_factor)
-        self.setWindowTitle(self.tr('GSV Api GUI v0.4.3   by  领航员未鸟'))
+        self.setWindowTitle(self.tr('GSV Api GUI v0.5.0   by  领航员未鸟'))
         self.setGeometry(100, 100, scaled_width, scaled_height)
 
         # Scale the font, in theory this is redundant but there are strange special cases

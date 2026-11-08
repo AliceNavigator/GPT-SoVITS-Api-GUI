@@ -323,7 +323,7 @@ class TTSGUI(QMainWindow):
             'cut2': self.tr('凑50字一切'),
             'cut3': self.tr('按中文句号。切'),
             'cut4': self.tr('按英文句号.切'),
-            'cut5': self.tr('按标点符号切')
+            'cut5': self.tr('按标点符号切'),
         }
         self.LANGUAGES = {
             'all_zh': self.tr('中文'),
@@ -336,7 +336,7 @@ class TTSGUI(QMainWindow):
             'yue': self.tr('粤英混合'),
             'ko': self.tr('韩英混合'),
             'auto': self.tr('多语种混合'),
-            'auto_yue': self.tr('多语种混合(粤)')
+            'auto_yue': self.tr('多语种混合(粤)'),
         }
         self.SAMPLE_STEPS = {
             4: '4',
@@ -344,7 +344,7 @@ class TTSGUI(QMainWindow):
             16: '16',
             32: '32',
             64: '64',
-            128: '128'
+            128: '128',
         }
         self.GPT_DIRS = [
             ('GPT_weights', 'v1'),
@@ -352,7 +352,9 @@ class TTSGUI(QMainWindow):
             ('GPT_weights_v2Pro', 'v2p'),
             ('GPT_weights_v2ProPlus', 'v2pp'),
             ('GPT_weights_v3', 'v3'),
-            ('GPT_weights_v4', 'v4')
+            ('GPT_weights_v4', 'v4'),
+            ('GPT_weights_v5dev', 'v5d'),
+            ('GPT_weights_v5turbo', 'v5t'),
         ]
         self.SOVITS_DIRS = [
             ('SoVITS_weights', 'v1'),
@@ -360,7 +362,9 @@ class TTSGUI(QMainWindow):
             ('SoVITS_weights_v2Pro', 'v2p'),
             ('SoVITS_weights_v2ProPlus', 'v2pp'),
             ('SoVITS_weights_v3', 'v3'),
-            ('SoVITS_weights_v4', 'v4')
+            ('SoVITS_weights_v4', 'v4'),
+            ('SoVITS_weights_v5dev', 'v5d'),
+            ('SoVITS_weights_v5turbo', 'v5t'),
         ]
         self.MODEL_PARAM_RESTRICTIONS = {
             'sovits': {
@@ -370,6 +374,8 @@ class TTSGUI(QMainWindow):
                 'v2pp': ['sample_steps', 'super_sampling'],
                 'v3': ['aux_ref_audio_paths', 'no_prompt'],
                 'v4': ['aux_ref_audio_paths', 'no_prompt', 'super_sampling'],
+                'v5d': ['aux_ref_audio_paths', 'no_prompt', 'super_sampling'],
+                'v5t': ['aux_ref_audio_paths', 'no_prompt', 'super_sampling', 'cfg_rate'],
             },
             'gpt': {
                 'v1': [],
@@ -378,6 +384,8 @@ class TTSGUI(QMainWindow):
                 'v2pp': [],
                 'v3': [],
                 'v4': [],
+                'v5d': [],
+                'v5t': [],
             }
         }
         self.config_manager = ConfigManager()
@@ -445,10 +453,12 @@ class TTSGUI(QMainWindow):
         self.text_input.setPlaceholderText(
             self.tr("在这里输入需要合成的文本..."
                     "\n\n使用方法：\n"
-                    "1.将本exe放入GPT-SoVITS-v2pro-20250604或更新的官方整合包下，双击启动，支持v1，v2，v2p，v2pp，v3，v4模型。\n"
-                    "2.将读取并使用GPT_weights，_v2，_v2Pro，_v2ProPlus，_v3, _v4与SoVITS_weights，_v2，_v2Pro，_v2ProPlus，_v3, _v4下的模型，请先完成训练获得模型。\n"
-                    "3.保存预设将保存当前所有合成参数设定，可视为一个说话人，后续可快速切换，亦可用于批量合成页面。\n"
-                    "4.默认使用整合包自带环境来调起并使用API，也可以在API管理页面自定义。\n"
+                    "1.将本exe放入GPT-SoVITS-v5-20261005或更新的官方整合包下，双击启动，支持v1，v2，v2p，v2pp，v3，v4，v5模型。\n"
+                    "2.将读取并使用GPT_weights，_v2，_v2Pro，_v2ProPlus，_v3，_v4，_v5dev，_v5turbo与SoVITS_weights，_v2，_v2Pro，_v2ProPlus，_v3，_v4，_v5dev，_v5turbo下的模型，请先完成训练获得模型。\n"
+                    "3.各版本模型有自己支持或不支持的参数，不支持的参数会在选择该模型时自动标灰禁用，对应参数也并不会传给API，这不是BUG。\n"
+                    "4.保存预设将保存当前所有合成参数设定，可视为一个说话人，后续可快速切换，亦可用于批量合成页面。\n"
+                    "5.默认使用整合包自带环境来调起并使用API，也可以在API管理页面自定义。\n"
+                    "6.由于API更新通常滞后于整合包发布，官方整合包未必第一时间兼容/修复API问题，出现问题时，请考虑尝试更新整合包或手动更新整合包代码版本。\n"
                     "\n此外，若无可用N卡并使用官方整合包，请在初次启动前修改GPT_SoVITS/configs/tts_infer.yaml中的device为cpu, is_half为false 以避免API启动失败。"
                     "\n\nGitHub开源地址: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI           by  领航员未鸟\n")
         )
@@ -716,7 +726,7 @@ class TTSGUI(QMainWindow):
         param_grid.addWidget(self.param_widgets['top_k'], 0, 1)
         param_grid.addWidget(QLabel(self.tr("Top P:")), 1, 0)
         param_grid.addWidget(self.param_widgets['top_p'], 1, 1)
-        param_grid.addWidget(QLabel(self.tr("Temperature:")), 2, 0)
+        param_grid.addWidget(QLabel(self.tr("Temp:")), 2, 0)
         param_grid.addWidget(self.param_widgets['temperature'], 2, 1)
 
         self.param_widgets['speed_factor'] = QDoubleSpinBox()
@@ -730,10 +740,34 @@ class TTSGUI(QMainWindow):
 
         param_grid.addWidget(QLabel(self.tr("语速:")), 0, 2)
         param_grid.addWidget(self.param_widgets['speed_factor'], 0, 3)
-        param_grid.addWidget(QLabel(self.tr("重复惩罚:")), 1, 2)
-        param_grid.addWidget(self.param_widgets['repetition_penalty'], 1, 3)
-        param_grid.addWidget(QLabel(self.tr("种子:")), 2, 2)
-        param_grid.addWidget(self.param_widgets['seed'], 2, 3)
+        param_grid.addWidget(QLabel(self.tr("重复惩罚:")), 0, 4)
+        param_grid.addWidget(self.param_widgets['repetition_penalty'], 0, 5)
+        param_grid.addWidget(QLabel(self.tr("种子:")), 1, 2)
+        param_grid.addWidget(self.param_widgets['seed'], 1, 3)
+
+        self.param_widgets['fragment_interval'] = QDoubleSpinBox()
+        self.param_widgets['fragment_interval'].setRange(0, 100)
+        self.param_widgets['fragment_interval'].setSingleStep(0.05)
+        self.param_widgets['fragment_interval'].setValue(0.3)
+        self.param_widgets['fragment_interval'].setSuffix("s")
+
+        self.param_widgets['cfg_rate'] = QDoubleSpinBox()
+        self.param_widgets['cfg_rate'].setRange(0, 2)
+        self.param_widgets['cfg_rate'].setDecimals(2)
+        self.param_widgets['cfg_rate'].setSingleStep(0.1)
+        self.param_widgets['cfg_rate'].setValue(1.3)
+
+        self.param_widgets['sample_steps'] = QComboBox()
+        for key, value in self.SAMPLE_STEPS.items():
+            self.param_widgets['sample_steps'].addItem(value, key)
+        self.param_widgets['sample_steps'].setCurrentIndex(3)
+
+        param_grid.addWidget(QLabel(self.tr("句间停顿:")), 1, 4)
+        param_grid.addWidget(self.param_widgets['fragment_interval'], 1, 5)
+        param_grid.addWidget(QLabel(self.tr("CFG:")), 2, 2)
+        param_grid.addWidget(self.param_widgets['cfg_rate'], 2, 3)
+        param_grid.addWidget(QLabel(self.tr("采样步数:")), 2, 4)
+        param_grid.addWidget(self.param_widgets['sample_steps'], 2, 5)
 
         gen_layout.addLayout(param_grid)
 
@@ -742,21 +776,16 @@ class TTSGUI(QMainWindow):
         self.param_widgets['parallel_infer'] = QCheckBox(self.tr("并行推理"))
         self.param_widgets['split_bucket'] = QCheckBox(self.tr("数据分桶"))
         self.param_widgets['super_sampling'] = QCheckBox(self.tr("音频超分"))
-        self.param_widgets['sample_steps'] = QComboBox()
-        for key, value in self.SAMPLE_STEPS.items():
-            self.param_widgets['sample_steps'].addItem(value, key)
-        self.param_widgets['sample_steps'].setCurrentIndex(3)
-
-        sample_steps_widget = QWidget()
-        sample_steps_layout = QHBoxLayout(sample_steps_widget)
-        sample_steps_layout.setContentsMargins(0, 0, 0, 0)
-        sample_steps_layout.addWidget(QLabel(self.tr("采样步数:")))
-        sample_steps_layout.addWidget(self.param_widgets['sample_steps'])
+        self.param_widgets['use_cuda_graph'] = QCheckBox(self.tr("CUDA Graph 加速"))
+        self.param_widgets['use_cuda_graph'].setChecked(True)
+        self.param_widgets['use_flash_attention'] = QCheckBox(self.tr("FlashAttn 加速"))
+        self.param_widgets['use_flash_attention'].setChecked(True)
 
         options_grid.addWidget(self.param_widgets['parallel_infer'], 0, 0)
-        options_grid.addWidget(sample_steps_widget, 0, 1)
-        options_grid.addWidget(self.param_widgets['split_bucket'], 1, 0)
-        options_grid.addWidget(self.param_widgets['super_sampling'], 1, 1)
+        options_grid.addWidget(self.param_widgets['split_bucket'], 0, 1)
+        options_grid.addWidget(self.param_widgets['super_sampling'], 0, 2)
+        options_grid.addWidget(self.param_widgets['use_cuda_graph'], 1, 0)
+        options_grid.addWidget(self.param_widgets['use_flash_attention'], 1, 1)
 
         gen_layout.addLayout(options_grid)
 
@@ -910,15 +939,19 @@ class TTSGUI(QMainWindow):
         combo = self.gpt_combo if model_type == 'gpt' else self.sovits_combo
         return combo.currentText().split('/')[0]
 
-    def update_param_restrictions(self):
+    def get_restricted_params(self):
         sovits_ver = self.get_model_version('sovits')
         gpt_ver = self.get_model_version('gpt')
-
-        restricted_params = set(
+        return set(
             self.MODEL_PARAM_RESTRICTIONS['sovits'].get(sovits_ver, []) +
             self.MODEL_PARAM_RESTRICTIONS['gpt'].get(gpt_ver, [])
         )
 
+    def is_param_restricted(self, param):
+        return param in self.get_restricted_params()
+
+    def update_param_restrictions(self):
+        restricted_params = self.get_restricted_params()
         for param, widget in self.param_widgets.items():
             widget.setEnabled(param not in restricted_params)
 
@@ -1451,15 +1484,22 @@ class TTSGUI(QMainWindow):
         params['text'] = self.text_input.toPlainText()
 
         for param, widget in self.param_widgets.items():
+            if self.is_param_restricted(param):
+                continue
+
             if isinstance(widget, QLineEdit):
                 if param == 'aux_ref_audio_paths':
                     value = widget.text().split(';') if widget.text() else []
-                elif param == 'prompt_text' and self.param_widgets['no_prompt'].isChecked() and self.get_model_version('sovits') not in {'v3', 'v4'}:
+                elif (
+                    param == 'prompt_text'
+                    and self.param_widgets['no_prompt'].isChecked()
+                    and not self.is_param_restricted('no_prompt')
+                ):
                     value = ""
                 else:
                     value = widget.text()
             elif isinstance(widget, QComboBox):
-                value = widget.currentData()  # Get current item's data (key)
+                value = widget.currentData()
             elif isinstance(widget, (QSpinBox, QDoubleSpinBox)):
                 value = widget.value()
             elif isinstance(widget, QCheckBox):
