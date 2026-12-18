@@ -268,17 +268,17 @@
         <translation type="obsolete">GSV Api GUI v0.1.0   by  领航员未鸟</translation>
     </message>
     <message>
-        <location filename="../gsv_api_gui.py" line="151"/>
+        <location filename="../gsv_api_gui.py" line="158"/>
         <source>语音合成</source>
         <translation>TTS</translation>
     </message>
     <message>
-        <location filename="../gsv_api_gui.py" line="155"/>
+        <location filename="../gsv_api_gui.py" line="162"/>
         <source>API管理</source>
         <translation>API Management</translation>
     </message>
     <message>
-        <location filename="../gsv_api_gui.py" line="160"/>
+        <location filename="../gsv_api_gui.py" line="167"/>
         <source>批量合成</source>
         <translation>Batch TTS</translation>
     </message>
@@ -300,7 +300,17 @@
     <message>
         <location filename="../gsv_api_gui.py" line="135"/>
         <source>GSV Api GUI v0.4.3   by  领航员未鸟</source>
-        <translation>GSV Api GUI v0.4.3   by  领航员未鸟</translation>
+        <translation type="obsolete">GSV Api GUI v0.4.3   by  领航员未鸟</translation>
+    </message>
+    <message>
+        <location filename="../gsv_api_gui.py" line="142"/>
+        <source>GSV Api GUI v0.5.0   by  领航员未鸟</source>
+        <translation type="obsolete">GSV Api GUI v0.5.0   by  领航员未鸟</translation>
+    </message>
+    <message>
+        <location filename="../gsv_api_gui.py" line="142"/>
+        <source>GSV Api GUI v0.5.1   by  领航员未鸟</source>
+        <translation>GSV Api GUI v0.5.1   by  领航员未鸟</translation>
     </message>
 </context>
 <context>
@@ -411,7 +421,7 @@
         <translation type="obsolete">Multi-Language Mixed (Cantonese)</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="420"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="428"/>
         <source>TTS GUI</source>
         <translation>TTS GUI</translation>
     </message>
@@ -421,22 +431,22 @@
         <translation type="obsolete">API Settings</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="886"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="915"/>
         <source>状态: API 未就绪</source>
         <translation>Status: API Not Ready</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="433"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="441"/>
         <source>检查</source>
         <translation>Check</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="695"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="705"/>
         <source>API URL:</source>
         <translation>API URL:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="437"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="445"/>
         <source>待合成文本:</source>
         <translation>Text to Synthesize:</translation>
     </message>
@@ -460,9 +470,9 @@ Usage:
 1. Place this exe in the GPT-SoVITS official integrated package directory and double-click to start.
 2. It will read and use models from GPT_weights_v2 and SoVITS_weights_v2 folders. Please complete training to obtain models first.
 3. Saving presets will store all current synthesis parameter settings, which can be treated as a speaker profile for quick switching and batch synthesis.
-4. By default, it uses the integrated package&apos;s built-in environment to call and use the API, but you can customize this in the API Management page.
+4. By default, it uses the integrated package's built-in environment to call and use the API, but you can customize this in the API Management page.
 
-Additionally, if you&apos;re using the official v2-240821 package, you may encounter issues with blank audio synthesis for languages like Cantonese. This is a known and resolved issue in GPT-SoVITS - update the package code to the latest repository version to fix it.
+Additionally, if you're using the official v2-240821 package, you may encounter issues with blank audio synthesis for languages like Cantonese. This is a known and resolved issue in GPT-SoVITS - update the package code to the latest repository version to fix it.
 
 GitHub: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI        by 领航员未鸟
 </translation>
@@ -473,167 +483,167 @@ GitHub: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI        by 领航员
         <translation type="obsolete">Control</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="505"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="515"/>
         <source>将会把合成的音频保存在该路径下...</source>
         <translation>Synthesized audio will be saved to this path...</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="675"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="685"/>
         <source>浏览</source>
         <translation>Browse</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="508"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="518"/>
         <source>打开</source>
         <translation>Open</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="510"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="520"/>
         <source>保存路径:</source>
         <translation>Save Path:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="518"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="528"/>
         <source>开始合成</source>
         <translation>Start Synthesis</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1328"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1361"/>
         <source>播放</source>
         <translation>Play</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="525"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="535"/>
         <source>保存音频</source>
         <translation>Save Audio</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="563"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="573"/>
         <source>预设</source>
         <translation>Preset</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="577"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="587"/>
         <source>保存</source>
         <translation>Save</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="578"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="588"/>
         <source>删除</source>
         <translation>Delete</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="589"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="599"/>
         <source>模型选择</source>
         <translation>Model Selection</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="598"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="608"/>
         <source>GPT 模型:</source>
         <translation>GPT Model:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="605"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="615"/>
         <source>SoVITS 模型:</source>
         <translation>SoVITS Model:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="614"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="624"/>
         <source>语言与文本设置</source>
         <translation>Language and Text Settings</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="623"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="633"/>
         <source>合成文本语种:</source>
         <translation>Text Lang:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="629"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="639"/>
         <source>参考音频语种:</source>
         <translation>Ref.audio Lang:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="640"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="650"/>
         <source>文本分割方式:</source>
         <translation>Text Split Method:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="648"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="658"/>
         <source>3-10秒的参考音频，超过会报错</source>
         <translation>3-10 second reference audio, longer will cause error</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="654"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="664"/>
         <source>参考音频:</source>
         <translation>Reference Audio:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="662"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="672"/>
         <source>不填则视为使用无参考文本模式</source>
         <translation>Empty means using no-reference text mode</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="663"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="673"/>
         <source>无参  </source>
         <translation>No Reference</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="666"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="676"/>
         <source>参考音频文本:</source>
         <translation>Reference Audio Text:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="674"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="684"/>
         <source>(可选)以额外的多个音频平均融合音色</source>
         <translation>(Optional) Average multiple audio files to blend voice characteristics</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="680"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="690"/>
         <source>辅助参考音频:</source>
         <translation>Auxiliary Reference Audio:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="690"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="700"/>
         <source>合成参数</source>
         <translation>Synthesis Parameters</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="715"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="725"/>
         <source>Top K:</source>
         <translation>Top K:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="717"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="727"/>
         <source>Top P:</source>
         <translation>Top P:</translation>
     </message>
     <message>
         <location filename="../GAG_tools/tts_gui_tab.py" line="719"/>
         <source>Temperature:</source>
-        <translation>Temperature:</translation>
+        <translation type="obsolete">Temperature:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="731"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="741"/>
         <source>语速:</source>
-        <translation>Speech Factor:</translation>
+        <translation>Speed x:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="733"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="743"/>
         <source>重复惩罚:</source>
-        <translation>Repetition Penalty:</translation>
+        <translation>Repeat Penalty:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="735"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="745"/>
         <source>种子:</source>
         <translation>Seed:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="742"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="776"/>
         <source>并行推理</source>
         <translation>Parallel Infer</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="743"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="777"/>
         <source>数据分桶</source>
         <translation>Split Bucket</translation>
     </message>
@@ -648,12 +658,12 @@ GitHub: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI        by 领航员
         <translation type="obsolete">Streaming Mode</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="771"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="800"/>
         <source>批次大小:</source>
         <translation>Batch Size:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="773"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="802"/>
         <source>分批阈值:</source>
         <translation>Batch Threshold:</translation>
     </message>
@@ -668,37 +678,37 @@ GitHub: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI        by 领航员
         <translation type="obsolete">Memory Usage:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1446"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1479"/>
         <source>错误</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="814"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="843"/>
         <source>指定的保存文件夹不存在</source>
         <translation>Specified save folder does not exist</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="822"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="851"/>
         <source>选择音频文件</source>
         <translation>Select Audio File</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="822"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="851"/>
         <source>Audio Files (*.wav)</source>
         <translation>Audio Files (*.wav)</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="868"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="897"/>
         <source>状态: 检查中...</source>
         <translation>Status: Checking...</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="882"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="911"/>
         <source>状态: API 就绪</source>
         <translation>Status: API Ready</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="889"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="918"/>
         <source>API 错误</source>
         <translation>API Error</translation>
     </message>
@@ -708,132 +718,132 @@ GitHub: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI        by 领航员
         <translation type="obsolete">{:.2f} GB / {:.2f} GB</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1008"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1041"/>
         <source>未检测到模型变更</source>
         <translation>No model changes detected</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1015"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1048"/>
         <source>模型切换时出错</source>
         <translation>Error during model switch</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1036"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1069"/>
         <source>请先输入需要合成的文本!</source>
         <translation>Please enter text for synthesis first!</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1045"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1078"/>
         <source>合成中...</source>
         <translation>Synthesizing...</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1063"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1096"/>
         <source>合成成功!</source>
         <translation>Synthesis Successful!</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1079"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1112"/>
         <source>合成失败!</source>
         <translation>Synthesis Failed!</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1080"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1113"/>
         <source>合成语音失败</source>
         <translation>Synthesis Failed</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1322"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1355"/>
         <source>停止</source>
         <translation>Stop</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1326"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1359"/>
         <source>尝试播放时出错: {}</source>
         <translation>Error while attempting playback: {}</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1431"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1464"/>
         <source>警告</source>
         <translation>Warning</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1237"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1270"/>
         <source>请先设置音频保存的路径。</source>
         <translation>Please set the audio save path first.</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1241"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1274"/>
         <source>目录不存在</source>
         <translation>Directory does not exist</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1241"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1274"/>
         <source> {} 不存在， 是否尝试新建该文件夹？</source>
         <translation>{} does not exist. Attempt to create new folder?</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1253"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1286"/>
         <source>音频保存至 {}</source>
         <translation>Audio saved to {}</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1256"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1289"/>
         <source>保存音频时出错: {}</source>
         <translation>Error saving audio: {}</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1341"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1374"/>
         <source>选择保存目录</source>
         <translation>Select Save Directory</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1392"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1425"/>
         <source>保存预设</source>
         <translation>Save Preset</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1392"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1425"/>
         <source>输入预设名:</source>
         <translation>Enter Preset Name:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1443"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1476"/>
         <source>成功</source>
         <translation>Success</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1425"/>
-        <source>已成功将当前参数保存为 &apos;{}&apos; !</source>
-        <translation>Current parameters successfully saved as &apos;{}&apos;!</translation>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1458"/>
+        <source>已成功将当前参数保存为 '{}' !</source>
+        <translation>Current parameters successfully saved as '{}'!</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1431"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1464"/>
         <source>默认预设不能被删除!</source>
         <translation>Default preset cannot be deleted!</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1435"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1468"/>
         <source>删除预设</source>
         <translation>Delete Preset</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1435"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1468"/>
         <source>确认删除当前预设 &quot;{}&quot;?</source>
         <translation>Confirm deletion of current preset &quot;{}&quot;?</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1443"/>
-        <source>预设 &apos;{}&apos; 已被成功删除!</source>
-        <translation>Preset &apos;{}&apos; successfully deleted!</translation>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1476"/>
+        <source>预设 '{}' 已被成功删除!</source>
+        <translation>Preset '{}' successfully deleted!</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1446"/>
-        <source>删除预设 &apos;{}&apos; 失败!</source>
-        <translation>Failed to delete preset &apos;{}&apos;!</translation>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1479"/>
+        <source>删除预设 '{}' 失败!</source>
+        <translation>Failed to delete preset '{}'!</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1485"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1525"/>
         <source>清理缓存时出错 {}: {}</source>
         <translation>Error clearing cache {}: {}</translation>
     </message>
@@ -857,19 +867,19 @@ Usage:
 1. Place this exe in the v3lora-20250401 official integrated package(or a newer version) directory and double-click to start.
 2. It will load models from GPT_weights,v2,v3 and SoVITS_weights,v2,v3 folders. Please complete training to obtain models first.
 3. Saving presets will store all current synthesis parameter settings, which can be treated as a speaker profile for quick switching and batch synthesis.
-4. By default, it uses the integrated package&apos;s built-in environment to call and use the API, but you can customize this in the API Management page.
+4. By default, it uses the integrated package's built-in environment to call and use the API, but you can customize this in the API Management page.
 
 Additionally, if no NVIDIA GPU is available and the official integrated package is used, modify the device to &quot;cpu&quot; and set is_half to &quot;false&quot; in GPT_SoVITS/configs/tts_infer.yaml before the initial launch to prevent API startup failures.
 
 GitHub: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI        by 领航员未鸟</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="744"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="778"/>
         <source>音频超分</source>
         <translation>Super Sampling</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="753"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="769"/>
         <source>采样步数:</source>
         <translation>Sample Steps:</translation>
     </message>
@@ -893,7 +903,7 @@ Usage:
 1. Place this exe in the v4-20250422fix official integrated package(or a newer version) directory and double-click to start.
 2. Loads models from GPT_weights,v2/v3/v4 and SoVITS_weights,v2/v3/v4 folders. Please complete training to obtain models first.
 3. Saving presets will store all current synthesis settings, which can be treated as a speaker profile for quick switching and batch synthesis.
-4. By default, it uses the integrated package&apos;s built-in environment to call and use the API, but you can customize this in the API Management page.
+4. By default, it uses the integrated package's built-in environment to call and use the API, but you can customize this in the API Management page.
 
 Additionally, if no NVIDIA GPU is available and the official integrated package is used, modify the device to &quot;cpu&quot; and set is_half to &quot;false&quot; in GPT_SoVITS/configs/tts_infer.yaml before the initial launch to prevent API startup failures.
 
@@ -913,13 +923,13 @@ GitHub: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI        by 领航员
 
 GitHub开源地址: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI           by  领航员未鸟
 </source>
-        <translation>Enter text to synthesize here...
+        <translation type="obsolete">Enter text to synthesize here...
 
 Usage:
 1. Place this exe in the v2pro-20250604 official integrated package(or a newer version) directory and double-click to start.
 2. Loads models from GPT_weights &amp; SoVITS_weights,v2/v2p/v2pp/v3/v4 folders. Please complete training to obtain models first.
 3. Saving presets will store all current synthesis settings, which can be treated as a speaker profile for quick switching and batch synthesis.
-4. By default, it uses the integrated package&apos;s built-in environment to call and use the API, but you can customize this in the API Management page.
+4. By default, it uses the integrated package's built-in environment to call and use the API, but you can customize this in the API Management page.
 
 Additionally, if no NVIDIA GPU is available and the official integrated package is used, modify the device to &quot;cpu&quot; and set is_half to &quot;false&quot; in GPT_SoVITS/configs/tts_infer.yaml before the initial launch to prevent API startup failures.
 
@@ -931,98 +941,153 @@ GitHub: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI        by 领航员
         <translation>Multi-Language Mixed (Cantonese)</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="463"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="473"/>
         <source>合成与编辑</source>
         <translation>Control &amp; Edit</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="469"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="479"/>
         <source>删除选中</source>
         <translation>Delete selection</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="471"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="481"/>
         <source>静音选中</source>
         <translation>Mute selection</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="479"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="489"/>
         <source>插入静音</source>
         <translation>Insert silence</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="483"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="493"/>
         <source>撤销</source>
         <translation>Undo</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="485"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="495"/>
         <source>重做</source>
         <translation>Redo</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="490"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="500"/>
         <source>静音时长:</source>
         <translation>Silence duration:</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="853"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="882"/>
         <source>状态: URL为空</source>
         <translation>Status: URL is empty.</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1072"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1105"/>
         <source>无法加载波形显示</source>
         <translation>Unable to load waveform display.</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1092"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1125"/>
         <source>请先选择要删除的区域
 （右键拖拽选择区域）</source>
         <translation>Please first select the area to delete
 (Right-click and drag to select region)</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1105"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1138"/>
         <source>删除选区时出错: {}</source>
         <translation>Failed to delete audio selection: {}</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1110"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1143"/>
         <source>请先选择要静音的区域
 （右键拖拽选择区域）</source>
         <translation>Please first select the area to mute
 (Right-click and drag to select region)</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1126"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1159"/>
         <source>静音选区时出错: {}</source>
         <translation>Failed to mute audio selection: {}</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1149"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1182"/>
         <source>插入静音时出错: {}</source>
         <translation>Failed to insert silence: {}</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1165"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1198"/>
         <source>应用编辑时出错: {}</source>
         <translation>Failed to apply edits: {}</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1192"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1225"/>
         <source>信息</source>
         <translation>Information</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1181"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1214"/>
         <source>没有更多操作可以撤销</source>
         <translation>Nothing left to undo</translation>
     </message>
     <message>
-        <location filename="../GAG_tools/tts_gui_tab.py" line="1192"/>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="1225"/>
         <source>没有更多操作可以重做</source>
         <translation>Nothing left to redo</translation>
+    </message>
+    <message>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="453"/>
+        <source>在这里输入需要合成的文本...
+
+使用方法：
+1.将本exe放入GPT-SoVITS-v5-20261005或更新的官方整合包下，双击启动，支持v1，v2，v2p，v2pp，v3，v4，v5模型。
+2.将读取并使用GPT_weights，_v2，_v2Pro，_v2ProPlus，_v3，_v4，_v5dev，_v5turbo与SoVITS_weights，_v2，_v2Pro，_v2ProPlus，_v3，_v4，_v5dev，_v5turbo下的模型，请先完成训练获得模型。
+3.各版本模型有自己支持或不支持的参数，不支持的参数会在选择该模型时自动标灰禁用，对应参数也并不会传给API，这不是BUG。
+4.保存预设将保存当前所有合成参数设定，可视为一个说话人，后续可快速切换，亦可用于批量合成页面。
+5.默认使用整合包自带环境来调起并使用API，也可以在API管理页面自定义。
+6.由于API更新通常滞后于整合包发布，官方整合包未必第一时间兼容/修复API问题，出现问题时，请考虑尝试更新整合包或手动更新整合包代码版本。
+
+此外，若无可用N卡并使用官方整合包，请在初次启动前修改GPT_SoVITS/configs/tts_infer.yaml中的device为cpu, is_half为false 以避免API启动失败。
+
+GitHub开源地址: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI           by  领航员未鸟
+</source>
+        <translation>Enter text to synthesize here...
+
+Usage:
+1. Place this exe in the v5-20261005 or newer official integrated package directory and double-click to start.
+2. Loads models from GPT_weights &amp; SoVITS_weights,v2/v2p/v2pp/v3/v4/v5 folders. Please complete training to obtain models first.
+3. Each model version supports only some parameters; unsupported ones are grayed out/disabled when selected and are not sent to the API. This is not a bug.
+4. Saving presets will store all current synthesis settings, which can be treated as a speaker profile for quick switching and batch synthesis.
+5. By default, it uses the integrated package's built-in environment to launch and use the API, but you can also customize this on the API Management page.
+6. API updates often lag behind package releases, so the official package may not immediately support/fix API issues. If so, update the package or its code.
+
+Additionally, if no NVIDIA GPU is available and you are using the official integrated package, change device to &quot;cpu&quot; and set is_half to &quot;false&quot; in GPT_SoVITS/configs/tts_infer.yaml before the first launch to avoid API startup failure.
+
+GitHub: https://github.com/AliceNavigator/GPT-SoVITS-Api-GUI        by 领航员未鸟</translation>
+    </message>
+    <message>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="729"/>
+        <source>Temp:</source>
+        <translation>Temp:</translation>
+    </message>
+    <message>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="765"/>
+        <source>句间停顿:</source>
+        <translation>Sentence pause:</translation>
+    </message>
+    <message>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="767"/>
+        <source>CFG:</source>
+        <translation>CFG:</translation>
+    </message>
+    <message>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="779"/>
+        <source>CUDA Graph 加速</source>
+        <translation>Use CUDA Graph</translation>
+    </message>
+    <message>
+        <location filename="../GAG_tools/tts_gui_tab.py" line="781"/>
+        <source>FlashAttn 加速</source>
+        <translation>Use FlashAttn</translation>
     </message>
 </context>
 <context>

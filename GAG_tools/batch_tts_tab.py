@@ -606,7 +606,7 @@ class BatchTTS(QWidget):
         with open(file_list, 'w', encoding='utf-8') as f:
             for audio in sorted(os.listdir(cache_dir)):
                 if audio.endswith('.wav'):
-                    f.write(f"file '{os.path.join(cache_dir, audio)}'\n")
+                    f.write(f"file '{audio}'\n")
 
         # Map formats to FFmpeg encoders
         format_encoders = {
